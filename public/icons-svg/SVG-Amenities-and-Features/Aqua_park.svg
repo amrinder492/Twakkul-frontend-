@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="7" y="12.5" width="14" height="30" stroke="black" stroke-width="2"/>
+<path d="M8 18.5H31C32.8333 18.5 36.5 19.6 36.5 24" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M26.0709 30.5C26.5561 27.1077 29.4735 24.5 33 24.5H42.9291C42.4439 27.8923 39.5265 30.5 36 30.5H26.0709Z" stroke="black" stroke-width="2"/>
+<circle cx="39" cy="39.5" r="3" stroke="black" stroke-width="2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27 30.5H25C25 37.6797 30.8203 43.5 38 43.5C38.3365 43.5 38.67 43.4872 39 43.4621V41.4552C38.6706 41.4848 38.3371 41.5 38 41.5C31.9249 41.5 27 36.5751 27 30.5Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M42 23.5L44 23.5C44 16.8726 38.1797 11.5 31 11.5C30.8046 11.5 30.6103 11.504 30.417 11.5119L30.417 13.5136C30.6098 13.5046 30.8042 13.5 31 13.5C37.2289 13.5 42 18.1249 42 23.5Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M38.5982 35.5822C38.4199 35.6012 38.2388 35.611 38.0555 35.611C35.2634 35.611 33 33.3476 33 30.5555H31C31 34.4521 34.1588 37.611 38.0555 37.611C38.2381 37.611 38.4191 37.604 38.5982 37.5904V35.5822ZM40 23.7714H36.1109C36.7287 23.5946 37.381 23.5 38.0555 23.5C38.73 23.5 39.3823 23.5946 40 23.7714Z" fill="black"/>
+<line x1="3" y1="12.5" x2="31" y2="12.5" stroke="black" stroke-width="2"/>
+<path d="M13.5 19V28.5M13.5 42V28.5M7 23.5H13M7 28.5H13.5" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M7 33.5H13.5" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M7 38.5H13.5" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M4 11.5L14 5L24 11.5" stroke="black" stroke-width="2" stroke-linecap="square"/>
+</svg>

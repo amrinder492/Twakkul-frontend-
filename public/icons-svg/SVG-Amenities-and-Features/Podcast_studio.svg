@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="17" y="5" width="14" height="26" rx="7" stroke="black" stroke-width="2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11 24C11 31.1797 16.8203 37 24 37C31.1797 37 37 31.1797 37 24H35C35 30.0751 30.0751 35 24 35C17.9249 35 13 30.0751 13 24H11Z" fill="black"/>
+<path d="M18 12H21" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M18 18H21" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M18 24H21" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M27 24H30" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M27 18H30" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M27 12H30" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M24 37V43.5" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M15 43H33" stroke="black" stroke-width="3" stroke-linecap="square"/>
+</svg>

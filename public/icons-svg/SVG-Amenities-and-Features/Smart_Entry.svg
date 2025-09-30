@@ -1,0 +1,17 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="17" cy="14" r="5" stroke="black" stroke-width="2"/>
+<mask id="path-2-inside-1_5425_74012" fill="white">
+<path d="M21 11H39C39.5523 11 40 11.4477 40 12V16C40 16.5523 39.5523 17 39 17H21V11Z"/>
+</mask>
+<path d="M21 11H39C39.5523 11 40 11.4477 40 12V16C40 16.5523 39.5523 17 39 17H21V11Z" stroke="black" stroke-width="4" mask="url(#path-2-inside-1_5425_74012)"/>
+<rect x="11" y="25" width="3" height="3" fill="black"/>
+<rect x="16" y="25" width="3" height="3" fill="black"/>
+<rect x="21" y="25" width="3" height="3" fill="black"/>
+<rect x="16" y="30" width="3" height="3" fill="black"/>
+<rect x="11" y="30" width="3" height="3" fill="black"/>
+<rect x="16" y="35" width="3" height="3" fill="black"/>
+<rect x="21" y="30" width="3" height="3" fill="black"/>
+<rect x="11" y="35" width="3" height="3" fill="black"/>
+<rect x="21" y="35" width="3" height="3" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 6H26V12.2676C26.2942 12.0974 26.6357 12 27 12C27.3643 12 27.7058 12.0974 28 12.2676V6C28 4.89543 27.1046 4 26 4H9C7.89543 4 7 4.89543 7 6V42C7 43.1046 7.89543 44 9 44H26C27.1046 44 28 43.1046 28 42V15.7324C27.7058 15.9026 27.3643 16 27 16C26.6357 16 26.2942 15.9026 26 15.7324V42H9L9 6Z" fill="black"/>
+</svg>

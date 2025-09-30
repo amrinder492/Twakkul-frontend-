@@ -1,0 +1,586 @@
+import { useState } from "react";
+import { useForm, SubmitHandler } from "react-hook-form";
+
+type Inputs = {
+  dateCreated: string;
+  supplier: string;
+  contract: string;
+  orderNo: string;
+  property: string;
+  supplierInvoiceNo: string;
+  paymentDate: string;
+  paymentMode: string;
+  paymentReceipt: string;
+  si: number;
+  item: string;
+  quantity: number;
+  aedRate: string;
+  discount: string;
+  aedAmount: string;
+  notes: string;
+  subTotal: string;
+  vat: string;
+  adjustment: string;
+  totalPaid: string;
+};
+
+const NewSupplierPaymentForm = () => {
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+
+  const {
+    register,
+    handleSubmit,
+    // watch,
+    // formState: { errors, isSubmitting },
+  } = useForm<Inputs>();
+
+  const onSubmit: SubmitHandler<Inputs> = (data) => console.log(data);
+
+  return (
+    <div
+      className=" absolute overflow-hidden flex flex-col w-auto max-h-[660px] rounded-[16px] px-9 py-7 bg-white rounded-4"
+      onClick={(e) => e.stopPropagation()}
+    >
+      {/* heading section */}
+      <div className="flex flex-col w-full h-[45px] gap-2 pt-4">
+        <div className="w-full flex justify-between">
+          <span className=" h-2b text-[#01407E]">New Supplier Payment</span>
+          <div className="flex gap-1">
+            <span className="link-1 text-[#717375] pt-[2px]">Payment No.</span>
+            <span className="h-2b">10123</span>
+          </div>
+        </div>
+
+        <div className="w-full border border-[#D8DCE0]"></div>
+      </div>
+
+      {/* main section */}
+      <form
+        onSubmit={handleSubmit(onSubmit)}
+        className="flex flex-col w-full max-h-[559px] overflow-auto no-scrollbar"
+      >
+        {/* section 1 */}
+        <div className="w-full flex gap-[72px] flex-col md:flex-row justify-between">
+          {/* left side */}
+          <div className="w-[460px] flex flex-col gap-2 justify-between py-5">
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="date-created" className="web-b-2 font-SeoulNamsan">
+                Date Created
+              </label>
+                <div className="relative h-11 flex w-full justify-end md:max-w-[320px] cursor-pointer">
+                <input
+                  type="date"
+                  {...register("dateCreated")}
+                  id="date-created"
+                  className="w-full text-[#0A0A0A] h-full border border-[#B3E5FC] px-4 rounded-[4px] outline-none appearance-none"
+                  style={{
+                    WebkitAppearance: "none",
+                    MozAppearance: "textfield",
+                  }}
+                />
+                <img
+                  src="/icons/calander.svg"
+                  alt="calander"
+                  className="absolute inset-y-0 hover:cursor-pointer bg-white cursor-pointer right-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-500 pointer-events-none"
+                />
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="supplier" className="web-b-2 font-SeoulNamsan">
+                Supplier
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[320px] h-11 border rounded-[4px] border-[#B3E5FC]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-4"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "supplier" ? null : "supplier"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "supplier" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="contact" className="web-b-2 font-SeoulNamsan">
+                Contract
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[320px] h-11 border rounded-[4px] border-[#B3E5FC]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-4"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "contract" ? null : "contract"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "contract" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="orderNo" className="web-b-2 font-SeoulNamsan">
+                Order Number
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[320px] h-11 border rounded-[4px] border-[#B3E5FC]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-4"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "orderNo" ? null : "orderNo"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "orderNo" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="property" className="web-b-2 font-SeoulNamsan">
+                Property
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[320px] h-11 border rounded-[4px] border-[#B3E5FC]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-4"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "property" ? null : "property"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "property" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+          {/* right side */}
+          <div className="w-[460px] flex flex-col gap-2 py-5">
+            <div className="w-full flex items-center justify-between">
+              <label
+                htmlFor="supplierInvoiceNo"
+                className="web-b-2 font-SeoulNamsan"
+              >
+                Supplier Invoice No.
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[292px] h-[44px] border border-[#B3E5FC] px-2 outline-none rounded-[4px]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-2"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "supplierInvoiceNo"
+                        ? null
+                        : "supplierInvoiceNo"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "supplierInvoiceNo" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="Payment-date" className="web-b-2 font-SeoulNamsan">
+                Payment Date
+              </label>
+               <div className="relative h-11 flex w-full justify-end md:max-w-[292px] cursor-pointer">
+                <input
+                  type="date"
+                  {...register("paymentDate")}
+                  id="payment-date"
+                  className="w-full text-[#0A0A0A] h-full border border-[#B3E5FC] px-4 rounded-[4px] outline-none appearance-none"
+                  style={{
+                    WebkitAppearance: "none",
+                    MozAppearance: "textfield",
+                  }}
+                />
+                <img
+                  src="/icons/calander.svg"
+                  alt="calander"
+                  className="absolute inset-y-0 hover:cursor-pointer bg-white cursor-pointer right-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-500 pointer-events-none"
+                />
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <label htmlFor="paymentMode" className="web-b-2 font-SeoulNamsan">
+                Payment Mode
+              </label>
+              {/* dropdown */}
+              <div className="relative w-[292px] h-[44px] border border-[#B3E5FC] px-2 outline-none rounded-[4px]">
+                <button
+                  className="flex justify-end items-center w-full h-full px-2"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "paymentMode" ? null : "paymentMode"
+                    )
+                  }
+                >
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "paymentMode" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Another action
+                    </div>
+                    <div className="block px-4 py-2 text-gray-800 hover:bg-gray-100">
+                      Something else here
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-full flex items-center justify-between">
+              <span className="web-b-2">Payment Receipt</span>
+              <label className="cursor-pointer border border-[#B3E5FC] justify-between h-11 px-2 flex items-center w-[292px]  bg-white text-gray-700 rounded-[4px]">
+                Upload Payment Receipt
+                <img src="/icons/upload.svg" alt="upload" className="w-5 h-5" />
+                <input
+                  type="file"
+                  {...register("paymentReceipt")}
+                  className="hidden"
+                />
+              </label>
+            </div>
+          </div>
+        </div>
+        {/* section 2 */}
+        <div className="w-full flex flex-col py-12">
+          <div className="flex flex-col md:gap-0 gap-2 justify-between md:flex-row md:justify-between">
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">SI</span>
+              <input
+                type="text"
+                {...register("si")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[40px] rounded-[4px]"
+                placeholder="01"
+              />
+              <input
+                type="text"
+                {...register("si")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[40px] rounded-[4px]"
+                placeholder="01"
+              />
+            </div>
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">Item</span>
+              <input
+                type="text"
+                {...register("item")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] lg:w-[450px] rounded-[4px]"
+                placeholder="Auto filled from Supplier Invoice"
+              />
+              <input
+                type="text"
+                {...register("item")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] lg:w-[450px] rounded-[4px]"
+                placeholder="Auto filled from Supplier Invoice"
+              />
+            </div>
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">Quantity</span>
+              <input
+                type="text"
+                {...register("quantity")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[88px] rounded-[4px] placeholder:text-end"
+                placeholder="000"
+              />
+              <input
+                type="text"
+                {...register("quantity")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[88px] rounded-[4px] placeholder:text-end"
+                placeholder="000"
+              />
+            </div>
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">AED Rate</span>
+              <input
+                type="text"
+                {...register("aedRate")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[140px] rounded-[4px] placeholder:text-end"
+                placeholder="00.00"
+              />
+              <input
+                type="text"
+                {...register("aedRate")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[140px] rounded-[4px] placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">Discount</span>
+              {/* dropdown */}
+              <div className="relative border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[88px] rounded-[4px] placeholder:text-end">
+                <button
+                  className="flex justify-end items-center w-full h-full px-2 gap-1"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "discountaed" ? null : "discountaed"
+                    )
+                  }
+                >
+                  {" "}
+                  <span>AED</span>
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "discountaed" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      10 AED
+                    </div>
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      20 AED
+                    </div>
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      50 AED
+                    </div>
+                  </div>
+                )}
+              </div>
+              <div className="relative border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[88px] rounded-[4px] placeholder:text-end">
+                <button
+                  className="flex justify-end items-center w-full h-full px-2 gap-1"
+                  onClick={() =>
+                    setOpenDropdown(
+                      openDropdown === "discountpercent"
+                        ? null
+                        : "discountpercent"
+                    )
+                  }
+                >
+                  {" "}
+                  <span>%</span>
+                  <img
+                    src="/icons/arrowDown.svg"
+                    alt="arrowDown"
+                    className="w-[10px] h-[10px]"
+                  />
+                </button>
+
+                {/* dropdown values */}
+                {openDropdown === "discountpercent" && (
+                  <div className="w-full z-10 absolute mt-2 bg-white border rounded-md shadow-lg">
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      5 %
+                    </div>
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      10 %
+                    </div>
+                    <div className="block px-2 py-2 text-gray-800 hover:bg-gray-100">
+                      20%
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="w-auto flex md:flex-col justify-between md:justify-normal gap-2">
+              <span className="web-h-5">AED Amount</span>
+              <input
+                type="text"
+                {...register("aedAmount")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[140px] rounded-[4px] placeholder:text-end"
+                placeholder="00.00"
+              />
+              <input
+                type="text"
+                {...register("aedAmount")}
+                className="border border-[#B3E5FC] h-11 px-2 outline-none w-[292px] md:w-[140px] rounded-[4px] placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+          </div>
+        </div>
+        {/* section 3 */}
+        <div className="w-full flex justify-between gap-8 flex-col md:flex-row">
+          {/* section 3 left */}
+          <div className="md:w-[478px] flex flex-col gap-2">
+            <span className="web-h-2">Notes</span>
+            <textarea
+              {...register("notes")}
+              id="notes"
+              className="w-full border border-[#B3E5FC] h-[148px] rounded-[4px] px-2 outline-none"
+            ></textarea>
+          </div>
+          {/* section 3 right */}
+          <div className="flex flex-col w-[430px] gap-2">
+            <div className="w-full flex justify-between items-center gap-20">
+              <label htmlFor="subtotal" className="web-b-2">
+                Subtotal
+              </label>
+              <input
+                type="text"
+                {...register("subTotal")}
+                id="subtotal"
+                className="w-[236px] h-11 border border-[#B3E5FC] rounded-[4px] outline-none px-2 placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+            <div className="w-full flex justify-between items-center gap-20">
+              <label htmlFor="VAT(5%)" className="web-b-2">
+                VAT(5%)
+              </label>
+              <input
+                type="text"
+                {...register("vat")}
+                id="VAT(5%)"
+                className="w-[236px] h-11 border border-[#B3E5FC] rounded-[4px] outline-none px-2 placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+            <div className="w-full flex justify-between items-center gap-20">
+              <label htmlFor="Adjustments" className="web-b-2">
+                Adjustments
+              </label>
+              <input
+                type="text"
+                {...register("adjustment")}
+                id="Adjustments"
+                className="min-w-[236px] h-11 border border-[#B3E5FC] rounded-[4px] outline-none px-2 placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+            <div className="w-full flex justify-between items-center gap-20">
+              <label htmlFor="total" className="web-b-2">
+                Total Paid
+              </label>
+              <input
+                type="text"
+                {...register("totalPaid")}
+                id="total"
+                className="w-[236px] h-11 border border-[#B3E5FC] rounded-[4px] outline-none px-2 placeholder:text-end"
+                placeholder="00.00"
+              />
+            </div>
+          </div>
+        </div>
+        {/* section 4 */}
+        <div className="w-full flex flex-col md:flex-row justify-center gap-4 md:gap-2 pt-12 pb-3">
+          <button className="md:w-[160px] h-12 font-PenumbraSansStd border rounded-[4px] border-[#D8DCE0]  bg-[#F5F5F5] web-h-4 text-[#01407E]">
+            Cancel
+          </button>
+          <button
+            type="submit"
+            className="md:w-[300px] h-12 font-PenumbraSansStd border rounded-[4px] border-[#D8DCE0]  bg-main-blue text-white web-h-4"
+          >
+            Save
+          </button>
+        </div>
+      </form>
+    </div>
+  );
+};
+
+export default NewSupplierPaymentForm;

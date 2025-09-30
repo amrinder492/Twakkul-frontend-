@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 44.5C13 39.8334 28.9 33.3 44.5 44.5" stroke="black" stroke-width="2" stroke-linecap="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.4368 18.63C17.9384 19.59 19.5315 21.1119 20.968 23.0868L12.5329 27.9568C11.5408 25.7253 11.0194 23.5847 10.9388 21.8042C10.8391 19.6013 11.4008 18.4136 12.0163 17.8932C12.1315 17.8159 12.2486 17.7404 12.3674 17.6667C13.0982 17.3252 14.4556 17.3634 16.4368 18.63ZM10.792 28.9619C9.48578 26.0896 8.85944 23.2671 8.93366 20.9511C6.97665 23.822 6.38975 27.4908 7.46018 30.8855L10.792 28.9619ZM22.7089 22.0817C20.6956 19.2639 18.3249 17.1854 16.1058 16.1717C20.0324 15.3597 24.1633 16.664 26.9068 19.658L22.7089 22.0817ZM28.4734 21.063L29.8669 20.2584C26.0271 14.1336 17.9955 12.1013 11.6835 15.7455C11.5882 15.8005 11.4938 15.8566 11.4003 15.9136C11.3498 15.9397 11.2999 15.967 11.2505 15.9955C11.0936 16.0861 10.9447 16.1874 10.8038 16.2988C5.16817 20.1504 3.27793 27.6677 6.5 33.7493L7.89322 32.9449L8.23342 32.7485L11.6924 30.7515L13.4247 29.7513L22.0762 24.7564L23.8086 23.7562L28.1335 21.2592L28.4734 21.063Z" fill="black"/>
+<path d="M10.75 15.1296L24 38" stroke="black" stroke-width="3" stroke-linecap="round"/>
+<circle cx="38" cy="12.8994" r="2.25" stroke="black" stroke-width="1.5"/>
+<path d="M38 8.89941V5.89941" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M38 19.8994V16.8994" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M45 12.8994L42 12.8994" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M34 12.8994L31 12.8994" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M35.071 10.071L32.9497 7.94971" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M42.8493 17.8491L40.728 15.7278" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M42.8493 7.94972L40.728 10.071" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M35.071 15.7278L32.9497 17.8491" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

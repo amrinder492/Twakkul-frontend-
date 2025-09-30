@@ -1,0 +1,267 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'SeoulNamsan', sans-serif, Arial, Helvetica;
+}
+
+
+@font-face {
+  font-family: "SeoulNamsan";
+  src: url("/font-one/seoul-namsan/SeoulNamsanM.woff2") format("woff2"),
+       url("/font-one/seoul-namsan/SeoulNamsanM.ttf") format("truetype");  
+       /* // font noto -regular */
+  font-weight: 400; /* Medium */
+  font-style: normal;
+  display: "swap",
+}
+
+@font-face {
+  font-family: "SeoulNamsan";
+  src: url("/font-one/seoul-namsan/SeoulNamsanB.woff2") format("woff2"),
+       url("/font-one/seoul-namsan/SeoulNamsanB.ttf") format("truetype"); 
+       /* // font noto - medium */
+  font-weight: 500; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SeoulNamsan";
+  src: url("/font-one/seoul-namsan/SeoulNamsanEB.woff2") format("woff2"),
+       url("/font-one/seoul-namsan/SeoulNamsanEB.ttf") format("truetype");  
+       /* // font noto - semibold */
+  font-weight: 600; /* Extra Bold */ 
+  font-style: normal;
+}
+
+
+
+/* PenumbraSansStd */
+@font-face {
+  font-family: "PenumbraSansStd";
+  src: url("/font-one/PenumbraSansStd-Regular.ttf") format("truetype");
+  font-weight: 400; /* Regular */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "noto-sans";
+  src: url("/font-one/noto-sans/NotoSans-Regular.ttf") format("truetype");
+  font-weight: 400; 
+  font-style: normal;
+  display: "swap",
+}
+@font-face {
+  font-family: "noto-sans";
+  src: url("/font-one/noto-sans/NotoSans-Medium.ttf") format("truetype");
+  font-weight: 500; 
+  font-style: normal;
+  display: "swap",
+}
+
+@font-face {
+  font-family: "noto-sans";
+  src: url("/font-one/noto-sans/NotoSans-SemiBold.ttf") format("truetype");
+  font-weight: 600; 
+  font-style: normal;
+  display: "swap",
+}
+
+
+@layer utilities{
+  
+  .flex-c {
+    @apply flex flex-col;
+  }
+  .flex-jc-ic {
+    @apply flex justify-center items-center;
+  }
+  .text-ad{
+    @apply text-[#AD0505]
+  }
+  .text-0a{
+    @apply text-[#0A0A0A]
+  }
+  .text-00{
+    @apply text-[#000000]
+  }
+  
+  .web-h-0{
+    @apply text-[24px] leading-[28px] tracking-[0.01em] font-[600];
+  }
+  .web-h-1{
+    @apply text-[21px] leading-[26px] tracking-[0.1em] font-[600];
+  }
+  .web-h-2{
+    @apply text-[19px] leading-[28px] tracking-[0.03em] font-[600] align-bottom;
+  }
+  .web-h-3{
+    @apply text-[17px] leading-[28px] tracking-[0.01em] font-[600] align-bottom;
+  }
+  .web-h-4{
+    @apply text-[16px] leading-[21px] tracking-[0.1em] font-[600];
+  }
+  .web-h-5{
+    @apply text-[15px] leading-[24px] tracking-[0.02em] font-[600] align-bottom;    
+  }
+
+  
+  .web-b-0{
+    @apply text-[24px] leading-[28px] tracking-[0.01em] font-[300] 
+  }
+  .web-b-1{
+    @apply text-[19px] leading-[27px] tracking-[0.01em] font-[300] 
+  }
+  .web-b-2{
+    @apply text-[17px] leading-[27px] tracking-[0.0025em] font-[300] font-SeoulNamsan align-bottom;
+  }
+  .web-b-3{
+    @apply text-[15px] leading-[23px] tracking-[0em] font-[400] align-bottom;
+  }
+  .web-b-4{
+    @apply text-[13px] leading-[18px] tracking-[0em] font-[300] 
+  }
+  .web-b-5{
+    @apply text-[11px] leading-[18px] tracking-[0em] font-[300] 
+  }
+
+  .web-l-1 {
+    @apply font-PenumbraSansStd text-[14px] leading-[16px] tracking-[0.03em] text-center font-[400];
+  }
+  .web-l-3 {
+    @apply font-PenumbraSansStd text-[15px] leading-[21px] tracking-[0.1em] text-center font-[400];
+  }
+
+
+  .link-1 {
+    @apply font-PenumbraSansStd text-[12px] leading-[21px] tracking-[0.03em] text-center font-[400] align-bottom
+  }
+  .link-2 {
+    @apply font-PenumbraSansStd text-[13px] leading-[21px] tracking-[0.03em] text-center font-[400] align-bottom
+  }
+  .link-3 {
+    @apply font-PenumbraSansStd text-[15px] leading-[21px] tracking-[0.1em] text-center font-[400] align-bottom
+  }
+  
+
+  .heading-1{
+    @apply text-[24px] leading-[28px] tracking-[0.01em] font-[600] align-bottom;
+  }
+
+  .h-2b{
+    @apply outline-none text-[18px] leading-[21px] tracking-[0.05em] font-[500] align-bottom font-PenumbraSansStd;
+  }
+  .tab{
+    @apply text-[11px] leading-[21px] tracking-[0.03em] font-[400] align-bottom font-PenumbraSansStd;
+  }
+  .b-2{
+    @apply text-[13px] leading-[18px] tracking-[0.02em] font-[300] align-bottom;
+  }
+
+  .err-msg{
+    @apply text-[#CE0606] text-sm md:text-lg
+  }
+
+  .text-ff{
+    @apply text-[#FFE6E6]
+  }
+
+}
+
+a link{
+  cursor:pointer
+}
+
+.bg-g2 {
+  background: linear-gradient(106.78deg, #410101 12.23%, #AD0505 53.15%, #CE0606 58.99%);
+}
+
+.bg-f4{
+  background: var(--Background-2, #F4F3EF);
+}
+
+.bg-lines{
+  background-image: url('/icons/navLines.svg');
+  background-repeat: repeat-x;
+  background-size: contain;
+}
+
+.text-main{
+  color: #FFE6E6;
+}
+
+.text-err{
+  color: #AD0505;
+}
+
+.bg-main{
+  background: linear-gradient(106.78deg, #410101 12.23%, #AD0505 53.15%, #CE0606 58.99%);
+  /* background-image: linear-gradient(106.78deg,#CE0606 0.53%,#AD0505 6.38%,#410101 47.3%); */
+}
+
+.bg-main-blue{
+  /* background: linear-gradient(91.03deg, #0259B0 0.68%, #01407E 20.55%, #01264C 80.14%); */
+  background: linear-gradient(91.03deg, #01264C 20.55%, #01407E 80.14%, #0259B0 100%);
+
+}
+
+.border-1p{
+  border-width: 1px;
+  border-color: #D8DCE0;
+}
+.border-1p-e6{
+  border-width: 1px;
+  border-color: #E6E6E6;
+}
+
+.border-05p{
+  border-width: 0.5px;
+  border-color: #D8DCE0;
+}
+
+.border-d8{
+  border-color: #D8DCE0
+}
+
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"].no-spinner {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+input[type="number"].no-spinner::-webkit-inner-spin-button,
+input[type="number"].no-spinner::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+.no-scrollbar {
+  scrollbar-width: none; /* hides scrollbar in Firefox */
+  -ms-overflow-style: none; /* hides scrollbar in Internet Explorer 10+ */
+}
+
+.hori-c{
+  horizontal-align: center;
+}
+.hori-r{
+  text-align: right;
+}
+.gm-style {
+  cursor: grab !important;
+}
+.gm-style:active {
+  cursor: grabbing !important;
+}
